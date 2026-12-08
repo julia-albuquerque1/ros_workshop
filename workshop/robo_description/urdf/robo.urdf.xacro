@@ -6,11 +6,15 @@
   <xacro:property name="wheel_sep" value="1.2"/>
 
   <link name="base_link">
-    <visual><geometry><box size="2.0 1.0 0.5"/></geometry></visual>
+    <visual>
+    <geometry>
+     <box size="2.0 1.0 0.5"/>
+    </geometry>
+    </visual>
     <collision><geometry><box size="2.0 1.0 0.5"/></geometry></collision>
     <inertial>
       <mass value="1.14"/>
-      <inertia ixx="0.119" iyy="0.404" izz="0.475" ixy="0" ixz="0" iyz="0"/>
+      <inertia ixx='0.096' ixy="0.0" ixz="0" iyy="0.40" iyz="0" izz="0.475"/>
     </inertial>
   </link>
 
